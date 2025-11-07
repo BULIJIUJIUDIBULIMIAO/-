@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+checkpoints/
+checkpoints_ablation/
+*.pt
+*.pth
+*.aux
+*.log
+*.out
+.idea/
+.vscode/

@@ -1,0 +1,86 @@
+{
+  "baseline": {
+    "config": {
+      "d_model": 256,
+      "num_heads": 8,
+      "num_encoder_layers": 3,
+      "num_decoder_layers": 3,
+      "d_ff": 1024,
+      "dropout": 0.1,
+      "activation": "relu"
+    },
+    "test_loss": 9.059631705284119,
+    "test_ppl": 8600.98237426949,
+    "num_params": 13219600
+  },
+  "fewer_heads": {
+    "config": {
+      "d_model": 256,
+      "num_heads": 4,
+      "num_encoder_layers": 3,
+      "num_decoder_layers": 3,
+      "d_ff": 1024,
+      "dropout": 0.1,
+      "activation": "relu"
+    },
+    "test_loss": 9.06468141078949,
+    "test_ppl": 8644.524647619593,
+    "num_params": 13219600
+  },
+  "fewer_layers": {
+    "config": {
+      "d_model": 256,
+      "num_heads": 8,
+      "num_encoder_layers": 2,
+      "num_decoder_layers": 2,
+      "d_ff": 1024,
+      "dropout": 0.1,
+      "activation": "relu"
+    },
+    "test_loss": 9.130318284034729,
+    "test_ppl": 9230.959568720038,
+    "num_params": 11376400
+  },
+  "smaller_ffn": {
+    "config": {
+      "d_model": 256,
+      "num_heads": 8,
+      "num_encoder_layers": 3,
+      "num_decoder_layers": 3,
+      "d_ff": 512,
+      "dropout": 0.1,
+      "activation": "relu"
+    },
+    "test_loss": 9.036353349685669,
+    "test_ppl": 8403.078028582135,
+    "num_params": 11643664
+  },
+  "higher_dropout": {
+    "config": {
+      "d_model": 256,
+      "num_heads": 8,
+      "num_encoder_layers": 3,
+      "num_decoder_layers": 3,
+      "d_ff": 1024,
+      "dropout": 0.3,
+      "activation": "relu"
+    },
+    "test_loss": 9.09987998008728,
+    "test_ppl": 8954.217954530788,
+    "num_params": 13219600
+  },
+  "gelu_activation": {
+    "config": {
+      "d_model": 256,
+      "num_heads": 8,
+      "num_encoder_layers": 3,
+      "num_decoder_layers": 3,
+      "d_ff": 1024,
+      "dropout": 0.1,
+      "activation": "gelu"
+    },
+    "test_loss": 9.061359763145447,
+    "test_ppl": 8615.858218934814,
+    "num_params": 13219600
+  }
+}
